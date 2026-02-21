@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NextUp Routine Clock</title>
+  
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-QKPMS6ZSTF"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-QKPMS6ZSTF');
+  </script>
+  
+  <link rel="stylesheet" href="styles.css?v=7">
+</head>
+<body>
+  <div class="page-shell">
+    <!-- Intro / description -->
+    <header class="landing-header">
+      <h1>NextUp Routine Clock</h1>
+      <p>
+        A visual routine clock that helps kids see what they are doing now and what comes next,
+        using colors, icons, and simple voice prompts.
+      </p>
+      <p class="landing-sub">
+        Keep this page open on a tablet or phone. Tap <strong>Edit schedule</strong> to customize
+        the daily routine for your child.
+      </p>
+    </header>
+
+    <!-- Clock face -->
+    <div class="clock-container">
+      <svg id="clock-svg" viewBox="0 0 200 200">
+        <g id="sectors"></g>
+
+        <!-- Outer circle -->
+        <circle cx="100" cy="100" r="98" fill="none" stroke="#333" stroke-width="4" />
+
+        <!-- Hour hand (arrow group) -->
+        <g id="hour-hand">
+          <line x1="100" y1="100" x2="100" y2="65"
+                stroke="black" stroke-width="4" stroke-linecap="round" />
+          <polygon points="100,45 93,65 107,65" fill="black" />
+        </g>
+
+        <!-- Minute and second hands -->
+        <line id="minute-hand" x1="100" y1="100" x2="100" y2="30"
+              stroke="#555" stroke-width="4" stroke-linecap="round" />
+        <line id="second-hand" x1="100" y1="100" x2="100" y2="20"
+              stroke="red" stroke-width="2" stroke-linecap="round" />
+
+        <!-- Center dot -->
+        <circle cx="100" cy="100" r="4" fill="#333" />
+      </svg>
+    </div>
+
+    <!-- Current / next activity labels -->
+    <div id="current-activity">
+      Loading...
+    </div>
+
+    <!-- Edit schedule button - centered below clock -->
+    <button
+      id="edit-schedule"
+      type="button"
+      style="
+        margin-top: 2.5rem;
+        padding: 0.6rem 1.5rem;
+        font-size: 1rem;
+        border-radius: 8px;
+        border: 2px solid #333;
+        cursor: pointer;
+        background: #ffffff;
+        color: #111827;
+        font-weight: 600;
+        box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        display: block;
+      "
+    >
+      Edit schedule
+    </button>
+
+        <!-- Feedback button -->
+    <button
+      id="feedback-button"
+      type="button"
+      style="
+        margin-top: 0.75rem;
+        padding: 0.5rem 1.3rem;
+        font-size: 0.95rem;
+        border-radius: 8px;
+        border: 1px solid #4b5563;
+        cursor: pointer;
+        background: #f3f4f6;
+        color: #111827;
+        font-weight: 500;
+        display: block;
+      "
+    >
+      Share feedback
+    </button>
+  </div>
+
+  <!-- Clock logic -->
+  <script src="app.js"></script>
+
+  <!-- Edit button behavior: go to setup page -->
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const editBtn = document.getElementById("edit-schedule");
+      if (editBtn) {
+        editBtn.addEventListener("click", () => {
+          window.location.href = "./setup.html";
+        });
+      }
+
+      // Feedback button behavior
+      const feedbackBtn = document.getElementById("feedback-button");
+      if (feedbackBtn) {
+        feedbackBtn.addEventListener("click", () => {
+          window.open("https://docs.google.com/forms/d/e/1FAIpQLSdBZ_mIHng_bV12cy0BpQKiRwdXhWgwqj-NNfIWHjNPHFuXQA/viewform?usp=publish-editor", "_blank");
+        });
+      }
+    });
+  </script>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
