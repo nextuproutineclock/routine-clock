@@ -103,7 +103,7 @@ svg text {
 
 /* Day / Night Colors */
 body.day-mode {
-  background: linear-gradient(135deg, #e8f4f8 0%, #d4e8f0 100%);
+  background: linear-gradient(135deg, #d9cec1 0%, #c6ae98 100%);
 }
 
 body.night-mode {
@@ -235,6 +235,7 @@ svg text {
     font-size: 4vmin;
   }
 }
+
 
 
 
