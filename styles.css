@@ -9,7 +9,7 @@
 body {
   min-height: 100vh;
   min-height: -webkit-fill-available; /* Safari fix */
-  background-color: #f0f8ff;
+  background-color: #d9cec1;
   font-family: sans-serif;
   transition: background-color 0.5s ease, color 0.5s ease;
   -webkit-text-size-adjust: 100%; /* Prevent text scaling */
@@ -103,7 +103,7 @@ svg text {
 
 /* Day / Night Colors */
 body.day-mode {
-  background: linear-gradient(135deg, #d9cec1 0%, #c6ae98 100%);
+  background: linear-gradient(135deg, #e8f4f8 0%, #d4e8f0 100%);
 }
 
 body.night-mode {
@@ -235,6 +235,7 @@ svg text {
     font-size: 4vmin;
   }
 }
+
 
 
 
